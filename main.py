@@ -6,7 +6,8 @@ OUTPUT_PATH = "/output/entry.txt"
 
 LINE = (
     "6:41 Monday, you tapped my lid twice like an elevator button, "
-    "so I am dripping floor by floor, bean by bean."
+    "so I am dripping floor by floor, bean by bean, toward a penthouse "
+    "of decaf."
 )
 
 
